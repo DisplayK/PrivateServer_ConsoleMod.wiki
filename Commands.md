@@ -1,6 +1,6 @@
 All commands for Console Mod as of 3.4.3
 
-Commands are NOT case sensitive, As you type commands into the console window, commands matching what you are typing will appear. Feel free to copy and paste commands into the console window. 
+Commands are NOT case sensitive, As you type commands into the console window, commands matching what you are typing will appear.
 
 You can enter max/min in place of a number to set the modifier to its maximum or minimum. 
 
