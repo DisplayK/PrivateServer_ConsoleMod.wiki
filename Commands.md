@@ -1,4 +1,4 @@
-### All commands for Console Mod as of 3.4.3
+#All commands for Console Mod as of 3.4.3
 | Server/Client | Command | Description |
 | ------------- | ------------- | ------------- |
 | Server | GiveItem | Allows you to give a player/players an item.|
