@@ -1,6 +1,6 @@
 All commands for Console Mod as of 3.4.3
 
-Commands are NOT case sensitive, As you type commands into the console window, commands matching what you are typing will appear.
+Commands are NOT case sensitive, As you type commands into the console window, commands matching what you are typing will appear. Feel free to copy and paste commands into the console window. 
 
 You can enter max/min in place of a number to set the modifier to its maximum or minimum. 
 
@@ -16,7 +16,7 @@ For player parameters, you can enter `@0` to `@[anynumber]` for individual playe
 | Server | Visible | Makes you invisivble if set to false. Wont fool the bots. Eg: "VIsible false", this will make you invisible. |
 | Client | ShowLocation | Display your current location on screen |
 | Client | crosshair | Toggles a crosshair in the center of the screen |
-| Server | tp | Teleport specified players to specified location/to you. Use `~` to specifie your location, eg `tp ~ ~ 1000` will teleport you to Z 1000 without moving in another direction or `tp @s` to telelport players to you |
+| Server | tp | Teleport specified players to specified location/to you. Use `~` to specify your location, eg `tp ~ ~ 1000` will teleport you to Z 1000 without moving in another direction or `tp @s` to telelport players to you |
 | Server | AuraAll | Changes the visibility of serveral auras in centermeters. `aura 1600` will set the auras to be visible from 16 meters |
 | Client | FlightSpeed | Change speed of flight mode. Default is 10 |
 | Server | Stop | Prevents the specified players from doing anything |
