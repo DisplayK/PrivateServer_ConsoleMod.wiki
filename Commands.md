@@ -1,6 +1,7 @@
 All commands for Console Mod as of 3.4.3
 
 Commands are NOT case sensitive, As you type commands into the console window, commands matching what you are typing will appear.
+
 You can enter max/min in place of a number to set the modifier to its maximum or minimum. 
 
 For player parameters, you can enter `@0` to `@[anynumber]` for individual players or `@a` for all players and bots, `@s` for all survivors, `@k` for all killers and `@b` for all bots, `@sb` for all survivor bots, `@kb` for all killer bots and `@t` for the player you are looking at (best used when bound to a key)
