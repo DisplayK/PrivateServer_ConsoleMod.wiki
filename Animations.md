@@ -1,6 +1,6 @@
 **The ID field will be used in Console mod 4.0 and currently has no other use**
 
-# ANIMATIONS FOR MALE SURVIVORS
+# MALE SURVIVOR
 | ID | PATH | ROLE | GENDER |
 | --- | --- | --- | --- |
 | tPose | DeadByDaylight/Content/Characters/Campers/Common/Animation/Female/AnimSequences/M_tPose | MALE | SURVIVOR |
@@ -775,7 +775,7 @@
 | DeathBed_Rescued_Out | DeadByDaylight/Content/Characters/Campers/Common/Animation/Female/Montage/DeathBed/AM_M_DeathBed_Rescued_Out | MALE | SURVIVOR |
 | TapeInteraction_Reversed | DeadByDaylight/Content/Characters/Campers/Common/Animation/Female/Montage/K27/AM_M_TapeInteraction_Reversed | MALE | SURVIVOR |
 
-# ANIMATIONS FOR FEMALE SURVIVORS
+# FEMALE SURVIVOR
 | ID | PATH | ROLE | GENDER |
 | --- | --- | --- | --- |
 | tPose | DeadByDaylight/Content/Characters/Campers/Common/Animation/Female/AnimSequences/F_tPose | FEMALE | SURVIVOR |
@@ -1521,12 +1521,12 @@
 | DeathBed_Rescued_Out | DeadByDaylight/Content/Characters/Campers/Common/Animation/Female/Montage/DeathBed/AM_F_DeathBed_Rescued_Out | FEMALE | SURVIVOR |
 | TapeInteraction_Reversed | DeadByDaylight/Content/Characters/Campers/Common/Animation/Female/Montage/K27/AM_F_TapeInteraction_Reversed | FEMALE | SURVIVOR |
 
-# ANIMATIONS FOR MALE KILLERS
+# MALE KILLER
 | ID | PATH | ROLE | GENDER |
 | --- | --- | --- | --- |
 | WIP | WIP | WIP| WIP |
 
-# ANIMATIONS FOR FEMALE KILLERS
+# FEMALE KILLER
 | ID | PATH | ROLE | GENDER |
 | --- | --- | --- | --- |
 | WIP | WIP | WIP| WIP |
