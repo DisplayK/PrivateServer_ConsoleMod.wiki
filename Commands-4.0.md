@@ -2,10 +2,11 @@ All commands for Console Mod as of 4.0.0
 
 Commands are NOT case sensitive, As you type commands into the console window, commands matching what you are typing will appear.
 
-You can enter max/min in place of a number to set the modifier to its maximum or minimum. 
+You can enter min/max in place of a number to set the modifier to its maximum or minimum. 
 
-For player parameters, you can enter `@0` to `@[anynumber]` for individual players or `@a` for all players and bots, `@s` for all survivors, `@k` for all killers and `@b` for all bots, `@sb` for all survivor bots, `@kb` for all killer bots and `@t` for the player you are looking at (best used when bound to a key)
+For player parameters, you can enter `@0` to `@[any number]` for individual players or `@a` for all players and bots, `@s` for all survivors, `@k` for all killers and `@b` for all bots, `@sb` for all survivor bots, `@kb` for all killer bots and `@t` for the player you are looking at (best used when bound to a key)
 
+You can also specify  `@[player, player, etc]` to use custom groups of players, eg `tp @[1, 3]` will teleport players 1 and 3, or you can also select players in the player list and use just `@` to use that selection, eg `tp @` will teleport any players selected in the player list
 
 # IN-GAME
 | Server/Client | Command |  Description |
@@ -81,6 +82,7 @@ For player parameters, you can enter `@0` to `@[anynumber]` for individual playe
 | Client | HideFirstPersonFx | Hides things like undetectable smoke etc |
 | Client | Alias | Allows adding a command that will execute another command with specific paramters set, eg: Alias Test `tag @s actionspeed 2 \| tag @s allmovementspeed 2`. Use `Alias remove [AliasName]` to remove alias |
 | Server | Anim | WIP Play animation on spceified characters. Eg `Anim [Role/Auto] [Gender/Auto] [Animation ID/Random] [Loop True/False (Optional)] [Mesh Index (Optional)]` |
+| Client | Export | Format and print data for console mod wiki |
 
 # MAIN MENU
 | Server/Client | Command | Description |
@@ -92,6 +94,6 @@ For player parameters, you can enter `@0` to `@[anynumber]` for individual playe
 | Client | Fov | Change the field of view. Default survivor fov is 90 and killer is 87. |
 | Client | TpSeperation | Seperation distance when teleporting multiple players. Default is 30. |
 | Client | Help | Open the console mod wiki |
-| Client | Alias | allows adding a command that will execute another command with specific paramters set, eg: Alias Test `tag @s actionspeed 2 | tag @s allmovementspeed 2` |
+| Client | Alias | allows adding a command that will execute another command with specific paramters set, eg: Alias Test `tag @s actionspeed 2 \| tag @s allmovementspeed 2` |
 | Client | Export | Format and print data for console mod wiki |
 | Client | SkipLobby | Skip the lobby/connecting to players screen. Specify `Auto` to auto skip whenever you are on that screen |
