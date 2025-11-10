@@ -1,10 +1,10 @@
-All commands for Console Mod as of 4.0.0
+All commands for Console Mod as of 4.0.0 Alpha 1
 
 Commands are NOT case sensitive, As you type commands into the console window, commands matching what you are typing will appear.
 
 You can enter min/max in place of a number to set the modifier to its maximum or minimum. 
 
-For player parameters, you can enter `@0` to `@[any number]` for individual players or `@a` for all players and bots, `@s` for all survivors, `@k` for all killers and `@b` for all bots, `@sb` for all survivor bots, `@kb` for all killer bots and `@t` for the player you are looking at (best used when bound to a key)
+For player parameters, you can enter `@0` to `@[anynumber]` for individual players or `@a` for all players and bots, `@s` for all survivors, `@k` for all killers and `@b` for all bots, `@sb` for all survivor bots, `@kb` for all killer bots and `@t` for the player you are looking at (best used when bound to a key)
 
 You can also specify  `@[player, player, etc]` to use custom groups of players, eg `tp @[1, 3]` will teleport players 1 and 3, or you can also select players in the player list and use just `@` to use that selection, eg `tp @` will teleport any players selected in the player list
 
@@ -40,7 +40,7 @@ You can also specify  `@[player, player, etc]` to use custom groups of players, 
 | Client | offsetcamera | Set your cameras offset XYZ,  `OffsetCamera 0 100 0` |
 | Server | Possess | Possess the specified character. `Possess @1` will make you possess the corresponding player. To make clients possess, `Possess @[player to make possess] @[player to be possessed]` |
 | Server | GiveAI | Spawns an AI Controller and makes it possess the specified character |
-| Server | ue | Run standard UE commands. |
+| Client | ue | Run standard UE commands. |
 | Server | SetScale | Values above 1 increase scale, values below (0.9 and down) decrease scale. 0.25 is quarter size. Takes player parameter. Setting 1 as the value will reset to normal size. (Correctly Syncs) |
 | Server | SmallMode | Makes the specified players tiny and the camera should automatically update accordingly. |
 | Client | bind | Bind a command to a key. Usage, `Bind `Command` `Key`` (You must use the quatation marks in the command), Example: `Bind `Spawn S random` `G``, this will spawn Survivors around the map when you press G |
