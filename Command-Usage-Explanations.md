@@ -5,13 +5,13 @@ Valid for 4.0.0+
 # UE
 *Client only, may have desync issues*
 
-This allows you to execute Unreal Engine and UETools commands. The result of executing these commands are not garenteed, as the commands are not implemented by Console Mod and no feed back is provided.
+This allows you to execute Unreal Engine and UETools commands. The result of executing these commands are not guaranteed, as the commands are not implemented by Console Mod and no feed back is provided.
 
 `ue net.MaxPlayersOverride 8` this will execute the unreal engine command `net.MaxPlayersOverride` with a value of `8`
 
 Whether or not the example ue command works is unrelated to Console Mod.
 
-# **SERVER/PERMISSION ONLY COMMNDS**
+# **SERVER/PERMISSION ONLY COMMANDS**
 
 # Gen
 *Server Only / Permission Required*
@@ -22,7 +22,7 @@ Allows you to set the state of generators within a given range.
 
 `Gen @2 Damage 1600 1`, this will damage all generators within `16` meters around player `2` by `100%`
 `Gen @2 Damage 1600 0.5`, this will damage all generators within `16` meters around player `2` by `50%`
-`Gen DisableRepair max`, this will prevent all generators from being completed, when generatots reach 90% they reset back to zero
+`Gen DisableRepair max`, this will prevent all generators from being completed, when generators reach 90% they reset back to zero
 `Gen Damage 3200 1`, this will damage all generators within `32` meters of the player executing the command by `100%`
 
 When no player is specified, the player executing the command is used for the center point of the range check.
@@ -174,7 +174,7 @@ Teleport specified players to specified location/to you. Use '~' to specify your
 
 Add a gameplay tag to any player/players. Gameplay tags are used by perks, so you can add most perk effects with this command.
 
-You can type `Tag` instead of `GameplayTag` to execute tthis command
+You can type `Tag` instead of `GameplayTag` to execute this command
 
 `Tag [Player (Optional)] [Gameplay Tag] [Value]`
 
@@ -193,7 +193,7 @@ Set your camera's XYZ offset.
 `OffsetCamera [X] [Y] [Z]`
 
 `OffsetCamera 0 100 0` your camera will be adjusted by `100` on the `Y` axis
-`OffsetCamera 0 0 0` Thiss will reset your cameras offset
+`OffsetCamera 0 0 0` This will reset your cameras offset
 
 # BoomArm
 *Client Only*
@@ -212,9 +212,9 @@ Allows boomarm variables to be changed (This relates to the camera)
 | Parameter | Explanation |
 | ------------- | ------------- | 
 | Pawncontrol | Selects the variable `UsePawnControlRotation`, specify `True` or `False` to enable/disable pawn control rotation |
-| ProbeSize | Update the size of the camera's collisions, specify a number to change its value, dont specify a number to see its current value |
-| TargetOffset | Update the offset from the target (Usally the player), Specify an XYZ to change the offset, specify nothing to see its current value |
-| SocketOffset | Update the offset from the socket the camera is attched to, specify an XYZ to change the offset, specify nothing to see its current value |
+| ProbeSize | Update the size of the camera's collisions, specify a number to change its value, don't specify a number to see its current value |
+| TargetOffset | Update the offset from the target (Usually the player), Specify an XYZ to change the offset, specify nothing to see its current value |
+| SocketOffset | Update the offset from the socket the camera is attached to, specify an XYZ to change the offset, specify nothing to see its current value |
 | ArmLength |  specify a number to change the value, specify nothing to see its current value |
 
 # Bind
@@ -222,7 +222,7 @@ Allows boomarm variables to be changed (This relates to the camera)
 
 Bind a command to a key. All commands and all parameters can be used.
 
-`Bind "[COMMAND]" "[KEY]"` (You must use the qutation marks)
+`Bind "[COMMAND]" "[KEY]"` (You must use the quotation marks)
 
 `Bind "Spawn Dwight" "H"` This will spawn `Dwight` each time the `H` key is pressed
 
