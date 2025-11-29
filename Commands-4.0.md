@@ -1,4 +1,4 @@
-All commands for Console Mod as of 4.0.0 Alpha 1
+All commands for Console Mod as of 4.0.0 Alpha 3
 
 Commands are NOT case sensitive, As you type commands into the console window, commands matching what you are typing will appear.
 
