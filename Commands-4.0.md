@@ -9,8 +9,8 @@ For player parameters, you can enter `@0` to `@[anynumber]` for individual playe
 You can also specify  `@[player, player, etc]` to use custom groups of players, eg `tp @[1, 3]` will teleport players 1 and 3, or you can also select players in the player list and use just `@` to use that selection, eg `tp @` will teleport any players selected in the player list
 
 # IN-GAME
-| Server/Client | Command |  Description |
-| --- | --- | ---- | 
+| Server/Client | Command | Parameters | Description |
+| --- | --- | ---- | --- |
 | Server | GiveItem | Allows you to give a player/players an item. |
 | Server | healthstate | Change the specified players healthstate.Eg, `heathstate @s injured` will injure all survivors. |
 | Server | Time | Change the speed the game runs at. Everything is affected. 1 is normal speed, 0 stops everything and 2 is 2x speed. |
@@ -40,7 +40,7 @@ You can also specify  `@[player, player, etc]` to use custom groups of players, 
 | Client | offsetcamera | Set your cameras offset XYZ,  `OffsetCamera 0 100 0` |
 | Server | Possess | Possess the specified character. `Possess @1` will make you possess the corresponding player. To make clients possess, `Possess @[player to make possess] @[player to be possessed]` |
 | Server | GiveAI | Spawns an AI Controller and makes it possess the specified character |
-| Client | ue | Run standard UE commands. |
+| Server | ue | Run standard UE commands. |
 | Server | SetScale | Values above 1 increase scale, values below (0.9 and down) decrease scale. 0.25 is quarter size. Takes player parameter. Setting 1 as the value will reset to normal size. (Correctly Syncs) |
 | Server | SmallMode | Makes the specified players tiny and the camera should automatically update accordingly. |
 | Client | bind | Bind a command to a key. Usage, `Bind `Command` `Key`` (You must use the quatation marks in the command), Example: `Bind `Spawn S random` `G``, this will spawn Survivors around the map when you press G |
@@ -83,10 +83,15 @@ You can also specify  `@[player, player, etc]` to use custom groups of players, 
 | Client | Alias | Allows adding a command that will execute another command with specific paramters set, eg: Alias Test `tag @s actionspeed 2 \| tag @s allmovementspeed 2`. Use `Alias remove [AliasName]` to remove alias |
 | Server | Anim | WIP Play animation on spceified characters. Eg `Anim [Role/Auto] [Gender/Auto] [Animation ID/Random] [Loop True/False (Optional)] [Mesh Index (Optional)]` |
 | Client | Export | Format and print data for console mod wiki |
+| Server | Tpto | Teleport to another player |
+| Server | Fill | Fill missing player slots with bots for 1v4. Specify numbers for custom player counts. Eg `Fill 4 16` will try to spawn 4 killers and 16 survivors, adjusted for players already in the match |
+| Server | Sleep | Places a player into the dreamworld from freddy's power, works with or without freddy in the match |
+| Server | Wake | Wakes a player from the dreamworld from freddy's power, works with or without freddy in the match |
+| Server | StatusEffect | WIP Apply any status effect. Usage: `StatusEffect [effect_id] [duration] [custom_param]` |
 
 # MAIN MENU
-| Server/Client | Command | Description |
-| --- | --- | ---- | 
+| Server/Client | Command | Parameters | Description |
+| --- | --- | ---- | --- |
 | Client | UE | Execute standard unreal engine/UETools commands |
 | Client | ResetHistory | Clears command history |
 | Client | Time | Change the speed the game runs at. Everything is affected. 1 is normal speed, 0 stops everything and 2 is 2x speed. |
