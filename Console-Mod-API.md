@@ -1,3 +1,5 @@
+**_Everything in here is for Console Mod 4.0+ Only_**
+
 You will want to be using console mods project, if not you will need to manually add the nessasery actors/event/etc with the same names from console mods project or copy over some files from the console mod project and set them to never cook (This may cause errors as the project source will be different)
 
 # Initial Setup
