@@ -59,10 +59,10 @@ In the place you want to create this actor (Eg Content/ModData/YourModsName) cli
 
  4.  Create the command data, one way to do this is to create a `Make SConsoleModCommandData` node
 
-`CommandObjectClass` is the class of the command actor created in the first step.
-`ClientOnly` means that the command has no server only functionality and can be executed by clients without permission.
-`RequiresPermission` means that the command can only be executed by the host and any players with permission to execute server only commands
-`HideFromSearch` this prevents the command from appearing as a suggestion when player are typing in the command text box
-`Parameters` this is optional, it allows you to specify what parameters your command uses so they can appear in searches as the player types your command
+- `CommandObjectClass` is the class of the command actor created in the first step.
+- `ClientOnly` means that the command has no server only functionality and can be executed by clients without permission.
+- `RequiresPermission` means that the command can only be executed by the host and any players with permission to execute server only commands
+- `HideFromSearch` this prevents the command from appearing as a suggestion when player are typing in the command text box
+- `Parameters` this is optional, it allows you to specify what parameters your command uses so they can appear in searches as the player types your command
 
 In the parameters array, Index 0 is a parameter that can be placed anywhere in the command, Index 1 is right after the commands name eg `Fov [index 1]`, the rest of the indexes follow the same pattern, eg `Fov [Index 1] [Index 2] [Index 3]`. The parameter system is a bit complicated and can be skipped if you are confused/don't need it.
