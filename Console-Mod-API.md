@@ -9,7 +9,7 @@ Go to `Class Settings`, under `Interfaces` click `Add` and search for `ConsoleMo
 
 Everything you want to do with console mod will happen after this event.
 
-# Executing a command
+# Executing a command automatically via function
 
  1. Using the `ConsoleMod` pin from the `OnConsoleModReady` event, add the function `ExecuteCommand` and connect `PlayerExecutingCommand` to `GetLocallyControlledCharacter`.
 
