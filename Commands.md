@@ -81,7 +81,7 @@ You can also specify  `@[player, player, etc]` to use custom groups of players, 
 | Server | DisableEndGame | Prevent the end game collapse from starting, doesn't work if the end game has already begun |
 | Client | HideFirstPersonFx | Hides things like undetectable smoke etc |
 | Client | Alias | Allows adding a command that will execute another command with specific paramters set, eg: Alias Test `tag @s actionspeed 2 \| tag @s allmovementspeed 2`. Use `Alias remove [AliasName]` to remove alias |
-| Server | Anim | WIP Play animation on spceified characters. Eg `Anim [Role/Auto] [Gender/Auto] [Animation ID/Random] [Loop True/False (Optional)] [Mesh Index (Optional)]` |
+| Server | Anim | Play animation on spceified characters. Eg `Anim [players (Optional)] [Animation ID/Random] [Loop True/False (Optional)]` or `Anim [players (Optional)] [Role/Auto] [Gender/Auto] [Animation ID/Random] [Loop True/False (Optional)] [Mesh Index (Optional)]` |
 | Client | Export | Format and print data for console mod wiki |
 | Server | Tpto | Teleport to another player |
 | Server | Fill | Fill missing player slots with bots for 1v4. Specify numbers for custom player counts. Eg `Fill 4 16` will try to spawn 4 killers and 16 survivors, adjusted for players already in the match |
@@ -101,9 +101,5 @@ You can also specify  `@[player, player, etc]` to use custom groups of players, 
 | Client | Alias | allows adding a command that will execute another command with specific paramters set, eg: Alias Test `tag @s actionspeed 2 \| tag @s allmovementspeed 2` |
 | Client | Export | Format and print data for console mod wiki |
 | Client | SkipLobby | Skip the lobby/connecting to players screen. Specify `Auto` to auto skip whenever you are on that screen |
-| Client | spawn3 |  |
-| Client | testdir |  |
-| Client | testa |  |
-| Client | testa2 |  |
 | Client | spawndwight | spawn 1 dwight and then freeze survivor bots |
 | Client | heal | Heal all survivors |
