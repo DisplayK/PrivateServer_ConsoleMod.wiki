@@ -1,19 +1,19 @@
 An explanation of how to use each command. WIP
 
-Valid for 4.0.0+
+Valid for 4.0.1+
 
-## UE
+# UE
 *Client only, may have desync issues*
 
-This allows you to execute Unreal Engine and UETools commands. The result of executing these commands are not guaranteed, as the commands are not implemented by Console Mod and no feed back is provided.
+This allows you to execute Unreal Engine and UETools commands. The result of executing these commands are not garenteed, as the commands are not implemented by Console Mod and no feed back is provided.
 
 `ue net.MaxPlayersOverride 8` this will execute the unreal engine command `net.MaxPlayersOverride` with a value of `8`
 
 Whether or not the example ue command works is unrelated to Console Mod.
 
-# **SERVER/PERMISSION ONLY COMMANDS**
+# **SERVER/PERMISSION ONLY COMMNDS**
 
-## Gen
+# Gen
 *Server Only / Permission Required*
 
 Allows you to set the state of generators within a given range.
@@ -22,12 +22,12 @@ Allows you to set the state of generators within a given range.
 
 `Gen @2 Damage 1600 1`, this will damage all generators within `16` meters around player `2` by `100%`
 `Gen @2 Damage 1600 0.5`, this will damage all generators within `16` meters around player `2` by `50%`
-`Gen DisableRepair max`, this will prevent all generators from being completed, when generators reach 90% they reset back to zero
+`Gen DisableRepair max`, this will prevent all generators from being completed, when generatots reach 90% they reset back to zero
 `Gen Damage 3200 1`, this will damage all generators within `32` meters of the player executing the command by `100%`
 
 When no player is specified, the player executing the command is used for the center point of the range check.
 
-#### Parameters
+## Parameters
 | Parameter | Explanation |
 | ------------- | ------------- | 
 | Damage | Damages the generator, provide a range and damage ammount after this parameter |
@@ -36,7 +36,7 @@ When no player is specified, the player executing the command is used for the ce
 | DisableRepair | Resets the generator when it reaches 90% |
 | EnableRepair | Allows the generator to reach 100% |
 
-## Hook
+# Hook
 *Server Only / Permission Required*
 
 Allows you to set the state of hooks within a given range.
@@ -54,7 +54,7 @@ Allows you to set the state of hooks within a given range.
 | Fix | Fixes broken hooks |
 | Break | Breaks non-broken hooks |
 
-## Spawn
+# Spawn
 *Server Only / Permission Required*
 
 Allows you to spawn characters, either randomly or with the characters name/role.
@@ -71,7 +71,7 @@ Allows you to spawn characters, either randomly or with the characters name/role
 
 The order of `Random`, `NoAI` and the collision handling type do not matter, only the character name is ordered, it must be first if specified.
 
-#### Parameters
+### Parameters
 | Parameter | Explanation |
 | ------------- | ------------- | 
 | Character Name | The name of the character to spawn, don't specify a name to spawn a random charatcer. Must be first parameter if specified at all |
@@ -81,7 +81,7 @@ The order of `Random`, `NoAI` and the collision handling type do not matter, onl
 | NoAI | The character will not be given AI when spawned |
 | Collision Handling Type | Specify how collisions should be handled (see below) |
 
-#### Collision Handling Types
+### Collision Handling Types
 | Name | Explanation |
 | ------------- | ------------- | 
 | IgnoreCollisions | Always Spawn, Ignore Collisions |
@@ -90,7 +90,7 @@ The order of `Random`, `NoAI` and the collision handling type do not matter, onl
 | DoNotSpawn | Do Not Spawn |
 | Default | Default |
 
-## Godmode
+# Godmode
 *Server Only / Permission Required*
 
 Will make the specified players instantly heal when taking damage.
@@ -101,7 +101,7 @@ Will make the specified players instantly heal when taking damage.
 `Godmode @s Toggle` will switch the current state of godmode for all survivors
 `Godmode @1 Disable` will disable godmode for player `1` (indexed from 0)
 
-## Possess
+# Possess
 *Server Only / Permission Required*
 
 Possess the specified character or make another player possess a character.
@@ -112,7 +112,7 @@ Possess the specified character or make another player possess a character.
 `Possess @2` This will make the player executing the command possess player `2` (indexed from 0)
 `Possess @1 @2` This will make player `1` possess player `2`, giving player `1` control over what was player `2`'s character
 
-## SetScale
+# SetScale
 *Server Only / Permission Required*
 
 Updates specified players scales. Syncs between all players and the camera automatically updates for the scale.
@@ -120,7 +120,7 @@ Updates specified players scales. Syncs between all players and the camera autom
 `SetScale @a 0.25` This will make all players use the scale `0.25` 
 `SetScale @a 1` This will reset the scale of all players
 
-## Healthstate
+# Healthstate
 *Server Only / Permission Required*
 
 Change the specified players healthstate. Can only be used on survivors.
@@ -129,7 +129,7 @@ Change the specified players healthstate. Can only be used on survivors.
 
 `Healthstate @s healthy` will heal all injured players
 
-#### Healthstates
+### Healthstates
 | State |
 |---|
 | Healthy |
@@ -137,7 +137,7 @@ Change the specified players healthstate. Can only be used on survivors.
 | Dying |
 | Dead |
 
-## Kill
+# Kill
 *Server Only / Permission Required*
 
 Sacrifice the specified players. Can only be used on survivors.
@@ -148,7 +148,7 @@ Sacrifice the specified players. Can only be used on survivors.
 `Kill @k` will have no affect
 
 
-## Visible
+# Visible
 *Server Only / Permission Required*
 
 Change players visibility. Wont fool bots.
@@ -157,7 +157,7 @@ Change players visibility. Wont fool bots.
 
 `Visible @s false` will make all survivors invisible
 
-## Teleport / tp
+# Teleport / tp
 *Server Only / Permission Required*
 
 Teleport specified players to specified location/to you. Use '~' to specify your location
@@ -168,13 +168,13 @@ Teleport specified players to specified location/to you. Use '~' to specify your
 `tp @s` will teleport all survivors to the player executing the command
 `tp ~ ~ 1000` will teleport the player executing the command to Z 1000 without moving in another direction
 
-## GameplayTag
+# GameplayTag
 
 *Server Only / Permission Required*
 
 Add a gameplay tag to any player/players. Gameplay tags are used by perks, so you can add most perk effects with this command.
 
-You can type `Tag` instead of `GameplayTag` to execute this command
+You can type `Tag` instead of `GameplayTag` to execute tthis command
 
 `Tag [Player (Optional)] [Gameplay Tag] [Value]`
 
@@ -183,9 +183,24 @@ You can type `Tag` instead of `GameplayTag` to execute this command
 `Tag @s ActionSpeed -0.5` will reduce all players action speed by `50%`
 `Tag @a ActionSpeed 0` will reset all players action speed
 
+# Anim
+
+*Server Only / Permission Required / Can be used by clients to play animations for their own character without permission*
+
+Automation for the UE_TOOLS command `UETools_SoftConstructAnimSequence`. This console mod command is fully replicated (All players will see the animations) and uses console mods player selection system. Under the hood the command is contrusted like this: `UETools_SoftConstructAnimSequence CHARACTER_REFERENCE_NAME {SKELETAL_MESH_COMPONENT_INDEX} {ANIM_PATH}-- {ENABLE_LOOPING}`
+
+Specifying Player/Role/Gender/Looping/Mesh Index is optional
+
+`Anim [players (Optional)] [Role/Auto (Optional)] [Gender/Auto (Optional)] [Animation ID/Random] [Loop True/False (Optional)] [Mesh Index (Optional)]`
+
+`Anim [Animation ID/Random]` will play an animation on the player executing the commands character, this can also be done by clients without permission and it will still be replicated (All players in the match see the animation)
+`Anim @s [Animation ID/Random]` will player an animation on all survivors
+`Anim get m s` will print out all animations for male survivors
+
+
 # **CLIENT ONLY COMMANDS** #
 
-## Offset Camera
+# Offset Camera
 *Client Only*
 
 Set your camera's XYZ offset.
@@ -193,9 +208,9 @@ Set your camera's XYZ offset.
 `OffsetCamera [X] [Y] [Z]`
 
 `OffsetCamera 0 100 0` your camera will be adjusted by `100` on the `Y` axis
-`OffsetCamera 0 0 0` This will reset your cameras offset
+`OffsetCamera 0 0 0` Thiss will reset your cameras offset
 
-## BoomArm
+# BoomArm
 *Client Only*
 
 Allows boomarm variables to be changed (This relates to the camera)
@@ -208,32 +223,32 @@ Allows boomarm variables to be changed (This relates to the camera)
 `BoomArm SocketOffset 75 20 0` this will set `SocketOffset` to `75 20 0`
 `BoomArm ArmLength 2` this will set `ArmLength` to `2`
 
-#### Parameters
+### Parameters
 | Parameter | Explanation |
 | ------------- | ------------- | 
 | Pawncontrol | Selects the variable `UsePawnControlRotation`, specify `True` or `False` to enable/disable pawn control rotation |
-| ProbeSize | Update the size of the camera's collisions, specify a number to change its value, don't specify a number to see its current value |
-| TargetOffset | Update the offset from the target (Usually the player), Specify an XYZ to change the offset, specify nothing to see its current value |
-| SocketOffset | Update the offset from the socket the camera is attached to, specify an XYZ to change the offset, specify nothing to see its current value |
+| ProbeSize | Update the size of the camera's collisions, specify a number to change its value, dont specify a number to see its current value |
+| TargetOffset | Update the offset from the target (Usally the player), Specify an XYZ to change the offset, specify nothing to see its current value |
+| SocketOffset | Update the offset from the socket the camera is attched to, specify an XYZ to change the offset, specify nothing to see its current value |
 | ArmLength |  specify a number to change the value, specify nothing to see its current value |
 
-## Bind
+# Bind
 *Client Only*
 
 Bind a command to a key. All commands and all parameters can be used.
 
-`Bind "[COMMAND]" "[KEY]"` (You must use the quotation marks)
+`Bind "[COMMAND]" "[KEY]"` (You must use the qutation marks)
 
 `Bind "Spawn Dwight" "H"` This will spawn `Dwight` each time the `H` key is pressed
 
-## Unbind
+# Unbind
 *Client Only*
 
 Unbinds a bound command from the `Bind` command. Cannot be used to bind/unbind any other features, only commands.
 
 `Unbind "[Key]"`
 
-##  RotateCamera
+#  RotateCamera
 *Client Only*
 
 Allows you to change the Roll, pitch and yaw of the camera.
