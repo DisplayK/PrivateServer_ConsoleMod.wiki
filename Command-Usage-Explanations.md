@@ -20,10 +20,10 @@ Allows you to set the state of generators within a given range.
 
 `Gen [player (optional)] [Damage/Reset/Complete/DisableRepair/EnableRepair] [range] [damage ammount for damage parameter]`
 
-`Gen @2 Damage 1600 1`, this will damage all generators within `16` meters around player `2` by `100%`
-`Gen @2 Damage 1600 0.5`, this will damage all generators within `16` meters around player `2` by `50%`
-`Gen DisableRepair max`, this will prevent all generators from being completed, when generatots reach 90% they reset back to zero
-`Gen Damage 3200 1`, this will damage all generators within `32` meters of the player executing the command by `100%`
+- Gen @2 Damage 1600 1`, this will damage all generators within `16` meters around player `2` by `100%`
+- `Gen @2 Damage 1600 0.5`, this will damage all generators within `16` meters around player `2` by `50%`
+- `Gen DisableRepair max`, this will prevent all generators from being completed, when generatots reach 90% they reset back to zero
+- `Gen Damage 3200 1`, this will damage all generators within `32` meters of the player executing the command by `100%`
 
 When no player is specified, the player executing the command is used for the center point of the range check.
 
@@ -43,10 +43,10 @@ Allows you to set the state of hooks within a given range.
 
 `Hook [Fix/Break] [Range/All]`
 
-`Hook all` Will print the status of all hooks
-`Hook Fix All` This will fix all hooks
-`Hook Break 3200` This will break all hooks within 32 meters (3200) of the player executing the command
-`Hook @2 Break 3200` This will break all hooks around player 2 with a radius of 32 meters (3200)
+- `Hook all` Will print the status of all hooks
+- `Hook Fix All` This will fix all hooks
+- `Hook Break 3200` This will break all hooks within 32 meters (3200) of the player executing the command
+- `Hook @2 Break 3200` This will break all hooks around player 2 with a radius of 32 meters (3200)
 
 #### Parameters
 | Parameter | Explanation |
@@ -61,13 +61,13 @@ Allows you to spawn characters, either randomly or with the characters name/role
 
 `Spawn [Character (Optional)] [Random (Optional)] [NoAI (Optional)] [Collision Handling Type (Optional)]`
 
-`Spawn` will spawn a random character
-`Spawn Random` will spawn a random character in a random location (based on hook positions)
-`Spawn s` will spawn a random survivor
-`Spawn Dwight` will spawn dwight
-`Spawn Dwight NoAI` will spawn dwight with no ai
-`Spawn Dwight IgnoreCollisions` will spawn dwight while ignoring collisions, thus allowing the character to be spawned inside walls etc
-`Spawn Dwight Random NoAI TryToAdjustDontSpawn` Will spawn dwight in a random location with no ai and the character will not spawn if a clear space is not found
+- `Spawn` will spawn a random character
+- `Spawn Random` will spawn a random character in a random location (based on hook positions)
+- `Spawn s` will spawn a random survivor
+- `Spawn Dwight` will spawn dwight
+- `Spawn Dwight NoAI` will spawn dwight with no ai
+- `Spawn Dwight IgnoreCollisions` will spawn dwight while ignoring collisions, thus allowing the character to be spawned inside walls etc
+- `Spawn Dwight Random NoAI TryToAdjustDontSpawn` Will spawn dwight in a random location with no ai and the character will not spawn if a clear space is not found
 
 The order of `Random`, `NoAI` and the collision handling type do not matter, only the character name is ordered, it must be first if specified.
 
@@ -97,9 +97,9 @@ Will make the specified players instantly heal when taking damage.
 
 `Godmode [Player (Optional)] [Enable/Disable/Toggle]`
 
-`Godmode @s Enable` will enable godmode for all survivors
-`Godmode @s Toggle` will switch the current state of godmode for all survivors
-`Godmode @1 Disable` will disable godmode for player `1` (indexed from 0)
+- `Godmode @s Enable` will enable godmode for all survivors
+- `Godmode @s Toggle` will switch the current state of godmode for all survivors
+- `Godmode @1 Disable` will disable godmode for player `1` (indexed from 0)
 
 # Possess
 *Server Only / Permission Required*
@@ -109,16 +109,16 @@ Possess the specified character or make another player possess a character.
 `Possess [Character To Possess]` OR
 `Possess [Current Character] [Character To Possess]`
 
-`Possess @2` This will make the player executing the command possess player `2` (indexed from 0)
-`Possess @1 @2` This will make player `1` possess player `2`, giving player `1` control over what was player `2`'s character
+- `Possess @2` This will make the player executing the command possess player `2` (indexed from 0)
+- `Possess @1 @2` This will make player `1` possess player `2`, giving player `1` control over what was player `2`'s character
 
 # SetScale
 *Server Only / Permission Required*
 
 Updates specified players scales. Syncs between all players and the camera automatically updates for the scale.
 
-`SetScale @a 0.25` This will make all players use the scale `0.25` 
-`SetScale @a 1` This will reset the scale of all players
+- `SetScale @a 0.25` This will make all players use the scale `0.25` 
+- `SetScale @a 1` This will reset the scale of all players
 
 # Healthstate
 *Server Only / Permission Required*
@@ -144,8 +144,8 @@ Sacrifice the specified players. Can only be used on survivors.
 
 `Kill [Player]`
 
-`Kill @s` will kill all survivors
-`Kill @k` will have no affect
+- `Kill @s` will kill all survivors
+- `Kill @k` will have no affect
 
 
 # Visible
@@ -165,8 +165,8 @@ Teleport specified players to specified location/to you. Use '~' to specify your
 `tp [Player (Optional)] [X] [Y] [Z]` OR
 `tp [Player]`
 
-`tp @s` will teleport all survivors to the player executing the command
-`tp ~ ~ 1000` will teleport the player executing the command to Z 1000 without moving in another direction
+- `tp @s` will teleport all survivors to the player executing the command
+- `tp ~ ~ 1000` will teleport the player executing the command to Z 1000 without moving in another direction
 
 # GameplayTag
 
@@ -178,10 +178,10 @@ You can type `Tag` instead of `GameplayTag` to execute tthis command
 
 `Tag [Player (Optional)] [Gameplay Tag] [Value]`
 
-`Tag ActionSpeed 10` will increase the player executing the commands action speed by `1000%`
-`Tag @s ActionSpeed 0.25` will increase all survivors action speed by `25%`
-`Tag @s ActionSpeed -0.5` will reduce all players action speed by `50%`
-`Tag @a ActionSpeed 0` will reset all players action speed
+- `Tag ActionSpeed 10` will increase the player executing the commands action speed by `1000%`
+- `Tag @s ActionSpeed 0.25` will increase all survivors action speed by `25%`
+- `Tag @s ActionSpeed -0.5` will reduce all players action speed by `50%`
+- `Tag @a ActionSpeed 0` will reset all players action speed
 
 # Anim
 
@@ -207,8 +207,8 @@ Set your camera's XYZ offset.
 
 `OffsetCamera [X] [Y] [Z]`
 
-`OffsetCamera 0 100 0` your camera will be adjusted by `100` on the `Y` axis
-`OffsetCamera 0 0 0` Thiss will reset your cameras offset
+- `OffsetCamera 0 100 0` your camera will be adjusted by `100` on the `Y` axis
+- `OffsetCamera 0 0 0` Thiss will reset your cameras offset
 
 # BoomArm
 *Client Only*
@@ -217,11 +217,11 @@ Allows boomarm variables to be changed (This relates to the camera)
 
 `BoomArm [Pawncontrol/ProbeSize/TargetOffset/SocketOffset/ArmLength] [Number/True/False/XYZ]`
 
-`BoomArm Pawncontrol false` this will set `UsePawnControlRotation` to `false`
-`BoomArm ProbeSize 2` this will set `ProbeSize` to `2`
-`BoomArm TargetOffset 75 20 0` this will set `TargetOffset` to `75 20 0`
-`BoomArm SocketOffset 75 20 0` this will set `SocketOffset` to `75 20 0`
-`BoomArm ArmLength 2` this will set `ArmLength` to `2`
+- `BoomArm Pawncontrol false` this will set `UsePawnControlRotation` to `false`
+- `BoomArm ProbeSize 2` this will set `ProbeSize` to `2`
+- `BoomArm TargetOffset 75 20 0` this will set `TargetOffset` to `75 20 0`
+- `BoomArm SocketOffset 75 20 0` this will set `SocketOffset` to `75 20 0`
+- `BoomArm ArmLength 2` this will set `ArmLength` to `2`
 
 ### Parameters
 | Parameter | Explanation |
@@ -253,5 +253,5 @@ Unbinds a bound command from the `Bind` command. Cannot be used to bind/unbind a
 
 Allows you to change the Roll, pitch and yaw of the camera.
 
-`RotateCamera [Roll] [Pitch] [Yaw]`
-`RotateCamera 0 90 0` Updates the cameras `Pitch` Offset by `90` without changing the `Roll` or `Yaw`
+- `RotateCamera [Roll] [Pitch] [Yaw]`
+- `RotateCamera 0 90 0` Updates the cameras `Pitch` Offset by `90` without changing the `Roll` or `Yaw`
