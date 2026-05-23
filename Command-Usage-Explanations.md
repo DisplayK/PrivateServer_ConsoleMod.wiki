@@ -194,7 +194,7 @@ Specifying Player/Role/Gender/Looping/Mesh Index is optional
 `Anim [players (Optional)] [Role/Auto (Optional)] [Gender/Auto (Optional)] [Animation ID/Random] [Loop True/False (Optional)] [Mesh Index (Optional)]`
 
 - `Anim [Animation ID/Random]` will play an animation on the player executing the commands character, this can also be done by clients without permission and it will still be replicated (All players in the match see the animation)
-- `Anim @s [Animation ID/Random]` will player an animation on all survivors
+- `Anim @s [Animation ID/Random]` will play an animation on all survivors
 - `Anim get m s` will print out all animations for male survivors
 
 
