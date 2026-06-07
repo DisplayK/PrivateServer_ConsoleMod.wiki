@@ -9,8 +9,8 @@ For player parameters, you can enter `@0` to `@[anynumber]` for individual playe
 You can also specify  `@[player, player, etc]` to use custom groups of players, eg `tp @[1, 3]` will teleport players 1 and 3, or you can also select players in the player list and use just `@` to use that selection, eg `tp @` will teleport any players selected in the player list
 
 # IN-GAME
-| Server/Client | Command | Parameters | Description |
-| --- | --- | ---- | --- |
+| Server/Client | Command | Description |
+| --- | --- | --- |
 | Server | GiveItem | Allows you to give a player/players an item. |
 | Server | healthstate | Change the specified players healthstate.Eg, `heathstate @s injured` will injure all survivors. |
 | Server | Time | Change the speed the game runs at. Everything is affected. 1 is normal speed, 0 stops everything and 2 is 2x speed. |
